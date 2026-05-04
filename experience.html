@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Star Night Experience — Dakhla For Stars</title>
+  <meta name="description" content="Immersive stargazing in the Sahara. Milky Way, telescopes, Bedouin tea in Dakhla." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/css/base.css" />
+  <link rel="stylesheet" href="src/css/animations.css" />
+  <link rel="stylesheet" href="src/css/components.css" />
+  <link rel="stylesheet" href="src/css/pages.css" />
+</head>
+<body>
+<div class="loading-screen" id="loadingScreen"><div class="loading-screen__content"><div class="loading-screen__text">The stars are aligning...</div><div class="loading-screen__bar"><div class="loading-screen__bar-fill"></div></div></div></div>
+<div class="custom-cursor" id="cursor"></div>
+<div id="page-transition"></div>
+
+<nav class="nav" id="mainNav"><div class="nav__inner">
+  <a href="index.html" class="nav__logo">Dakhla<span>ForStars</span></a>
+  <div class="nav__links" id="navLinks">
+    <a href="index.html" class="nav__link">Home</a><a href="stay.html" class="nav__link">Stay</a>
+    <a href="activities.html" class="nav__link">Activities</a><a href="experience.html" class="nav__link active">Experience</a>
+    <a href="gallery.html" class="nav__link">Gallery</a><a href="booking.html" class="nav__link">Booking</a>
+    <a href="contact.html" class="nav__link">Contact</a><a href="booking.html" class="btn btn--primary nav__cta">Book Now</a>
+  </div>
+  <div class="nav__burger" id="navBurger"><span></span><span></span><span></span></div>
+</div></nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="experience-section" id="expHero">
+  <div class="experience-section__bg"><img src="images/experience-stars-bg.jpg" alt="Milky Way over Sahara" /></div>
+  <canvas id="starfield" style="position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;"></canvas>
+  <div class="container" style="position:relative;z-index:2;">
+    <div class="experience-section__content anim-fade-up" style="max-width:650px;">
+      <div class="section-label">Signature Experience</div>
+      <h1 style="margin-bottom:var(--sp-md);">The<br/><span class="text-gold-gradient">Star Night</span></h1>
+      <p class="serif" style="font-size:var(--fs-lg);color:var(--clr-sand-light);font-style:italic;margin-bottom:var(--sp-md);">"When the sun sets over the Sahara, a billion suns take its place."</p>
+      <p class="text-muted" style="max-width:480px;line-height:1.8;margin-bottom:var(--sp-lg);">Our signature experience transports you to the heart of the desert for an unforgettable night under the cosmos. Zero light pollution. Infinite wonder.</p>
+      <a href="booking.html" class="btn btn--primary">Book Star Night — €85</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TIMELINE ═══ -->
+<section class="section">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:var(--sp-xl);"><div class="section-label" style="justify-content:center;">The Journey</div><h2 class="reveal" style="max-width:none;">Your Night <span class="text-gradient">Unfolds</span></h2></div>
+    <div class="timeline" id="timeline">
+      <div class="timeline__item reveal delay-100"><div class="timeline__time text-accent">18:30</div><div class="timeline__dot"></div><div class="timeline__content glass" style="padding:var(--sp-lg);border-radius:var(--r-lg);"><h4>Desert Departure</h4><p class="text-muted" style="font-size:var(--fs-sm);margin-top:.5rem;">Board our 4x4 convoy and head deep into the golden dunes.</p></div></div>
+      <div class="timeline__item reveal delay-200"><div class="timeline__time text-accent">19:15</div><div class="timeline__dot"></div><div class="timeline__content glass" style="padding:var(--sp-lg);border-radius:var(--r-lg);"><h4>Sunset Ceremony</h4><p class="text-muted" style="font-size:var(--fs-sm);margin-top:.5rem;">Watch the sky shift from amber to violet at our private dune camp.</p></div></div>
+      <div class="timeline__item reveal delay-300"><div class="timeline__time text-accent">20:00</div><div class="timeline__dot"></div><div class="timeline__content glass" style="padding:var(--sp-lg);border-radius:var(--r-lg);"><h4>Bedouin Feast</h4><p class="text-muted" style="font-size:var(--fs-sm);margin-top:.5rem;">Traditional Moroccan dinner — tagine, couscous, mint tea around the campfire.</p></div></div>
+      <div class="timeline__item reveal delay-400"><div class="timeline__time text-accent">21:30</div><div class="timeline__dot"></div><div class="timeline__content glass" style="padding:var(--sp-lg);border-radius:var(--r-lg);"><h4>Cosmic Theatre</h4><p class="text-muted" style="font-size:var(--fs-sm);margin-top:.5rem;">Professional telescopes unveil planets, nebulae, and constellations.</p></div></div>
+      <div class="timeline__item reveal delay-500"><div class="timeline__time text-accent">23:00</div><div class="timeline__dot"></div><div class="timeline__content glass" style="padding:var(--sp-lg);border-radius:var(--r-lg);"><h4>Silent Contemplation</h4><p class="text-muted" style="font-size:var(--fs-sm);margin-top:.5rem;">Lie back on Berber blankets. No phones. Just you and infinity.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ INCLUDED ═══ -->
+<section class="section" style="background:var(--grad-sand);">
+  <div class="container">
+    <div class="why-dakhla__grid">
+      <div class="reveal-left">
+        <div class="section-label">Included</div>
+        <h2 class="section-title">Everything You<br/><span class="text-gold-gradient">Need</span></h2>
+        <ul class="activity-detail__includes" style="max-width:400px;">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> 4x4 desert transport (round trip)</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Traditional Moroccan dinner</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Professional telescope sessions</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Expert astronomy guide</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Star maps & constellation guide</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Blankets, cushions & campfire</li>
+        </ul>
+      </div>
+      <div class="why-dakhla__image reveal-right"><img src="images/experience-included.jpg" alt="Stargazing setup" loading="lazy" /></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS ═══ -->
+<section class="section">
+  <div class="container" style="text-align:center;">
+    <div class="why-dakhla__stats" style="justify-content:center;gap:var(--sp-2xl);flex-wrap:wrap;">
+      <div class="why-dakhla__stat reveal delay-100"><div class="why-dakhla__stat-number text-accent">6,000+</div><div class="why-dakhla__stat-label text-muted">Visible Stars</div></div>
+      <div class="why-dakhla__stat reveal delay-200"><div class="why-dakhla__stat-number text-accent">0</div><div class="why-dakhla__stat-label text-muted">Light Pollution</div></div>
+      <div class="why-dakhla__stat reveal delay-300"><div class="why-dakhla__stat-number text-accent">4.9</div><div class="why-dakhla__stat-label text-muted">Guest Rating</div></div>
+      <div class="why-dakhla__stat reveal delay-400"><div class="why-dakhla__stat-number text-accent">320+</div><div class="why-dakhla__stat-label text-muted">Clear Nights/Year</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="section cta-banner">
+  <div class="container" style="text-align:center;">
+    <h2 class="reveal">The Stars Are<br/><span class="text-gold-gradient">Waiting for You</span></h2>
+    <p class="text-muted reveal delay-200" style="max-width:500px;margin:var(--sp-sm) auto var(--sp-lg);">Limited to 12 guests per night. Reserve your spot under the infinite sky.</p>
+    <a href="booking.html" class="btn btn--primary reveal delay-400">Reserve Star Night</a>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer"><div class="container"><div class="footer__grid">
+  <div><div class="nav__logo" style="margin-bottom:.5rem;">Dakhla<span>ForStars</span></div><p class="footer__brand-desc">A luxury eco-adventure lodge on the Dakhla lagoon, Morocco.</p></div>
+  <div><div class="footer__heading">Explore</div><a href="stay.html" class="footer__link">Accommodation</a><a href="activities.html" class="footer__link">Activities</a><a href="experience.html" class="footer__link">Star Night</a><a href="gallery.html" class="footer__link">Gallery</a></div>
+  <div><div class="footer__heading">Booking</div><a href="booking.html" class="footer__link">Reserve</a><a href="contact.html" class="footer__link">Contact Us</a><a href="contact.html#faq" class="footer__link">FAQ</a></div>
+  <div><div class="footer__heading">Connect</div><a href="#" class="footer__link">Instagram</a><a href="#" class="footer__link">Facebook</a><a href="#" class="footer__link">YouTube</a><a href="#" class="footer__link">WhatsApp</a></div>
+</div><div class="footer__bottom"><div>&copy; 2026 Dakhla For Stars.</div><div>Crafted with wind &amp; starlight</div></div></div></footer>
+
+<a href="booking.html" class="sticky-cta btn btn--primary anim-pulse-glow" id="stickyCta">Book Now</a>
+<a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+<script type="module" src="src/js/experience.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking — Dakhla For Stars | Reserve Your Adventure</title>
+  <meta name="description" content="Book your stay at Dakhla For Stars. Reserve luxury bungalows, kitesurfing lessons, and Saharan desert tours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/css/base.css" />
+  <link rel="stylesheet" href="src/css/animations.css" />
+  <link rel="stylesheet" href="src/css/components.css" />
+  <link rel="stylesheet" href="src/css/pages.css" />
+</head>
+<body>
+<div class="loading-screen" id="loadingScreen"><div class="loading-screen__content"><div class="loading-screen__text">Preparing booking...</div><div class="loading-screen__bar"><div class="loading-screen__bar-fill"></div></div></div></div>
+<div class="custom-cursor" id="cursor"></div>
+<div id="page-transition"></div>
+
+<nav class="nav" id="mainNav"><div class="nav__inner">
+  <a href="index.html" class="nav__logo">Dakhla<span>ForStars</span></a>
+  <div class="nav__links" id="navLinks">
+    <a href="index.html" class="nav__link">Home</a><a href="stay.html" class="nav__link">Stay</a>
+    <a href="activities.html" class="nav__link">Activities</a><a href="experience.html" class="nav__link">Experience</a>
+    <a href="gallery.html" class="nav__link">Gallery</a><a href="booking.html" class="nav__link active">Booking</a>
+    <a href="contact.html" class="nav__link">Contact</a><a href="booking.html" class="btn btn--primary nav__cta">Book Now</a>
+  </div>
+  <div class="nav__burger" id="navBurger"><span></span><span></span><span></span></div>
+</div></nav>
+
+<section class="stay-hero" style="background:var(--grad-hero);">
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="section-label anim-fade-up">Reservations</div>
+    <h1 class="anim-fade-up delay-100">Secure Your<br/><span class="text-gold-gradient">Saharan Escape</span></h1>
+    <p class="text-muted anim-fade-up delay-200" style="max-width:500px;margin:var(--sp-md) auto 0;">Plan your dates, choose your accommodation, and add your favorite adventures.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="booking-wizard glass" id="bookingApp" style="padding:var(--sp-lg);border-radius:var(--r-lg);">
+      <h2 style="text-align:center;margin-bottom:var(--sp-lg);">Booking System Loading...</h2>
+      <!-- Booking interface injected by JS -->
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer__grid">
+  <div><div class="nav__logo" style="margin-bottom:.5rem;">Dakhla<span>ForStars</span></div><p class="footer__brand-desc">A luxury eco-adventure lodge on the Dakhla lagoon, Morocco.</p></div>
+  <div><div class="footer__heading">Explore</div><a href="stay.html" class="footer__link">Accommodation</a><a href="activities.html" class="footer__link">Activities</a><a href="experience.html" class="footer__link">Star Night</a><a href="gallery.html" class="footer__link">Gallery</a></div>
+  <div><div class="footer__heading">Booking</div><a href="booking.html" class="footer__link">Reserve</a><a href="contact.html" class="footer__link">Contact Us</a><a href="contact.html#faq" class="footer__link">FAQ</a></div>
+  <div><div class="footer__heading">Connect</div><a href="#" class="footer__link">Instagram</a><a href="#" class="footer__link">Facebook</a><a href="#" class="footer__link">YouTube</a><a href="#" class="footer__link">WhatsApp</a></div>
+</div><div class="footer__bottom"><div>&copy; 2026 Dakhla For Stars.</div><div>Crafted with wind &amp; starlight</div></div></div></footer>
+
+<script type="module" src="src/js/booking.js"></script>
+</body>
+</html>
